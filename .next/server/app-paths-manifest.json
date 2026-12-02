@@ -1,8 +1,8 @@
 {
-  "/page": "app/page.js",
-  "/tempo-traveller-rent/page": "app/tempo-traveller-rent/page.js",
-  "/luxury-car-rental/page": "app/luxury-car-rental/page.js",
+  "/car-rent-faridabad/page": "app/car-rent-faridabad/page.js",
+  "/taxi-service-meerut/page": "app/taxi-service-meerut/page.js",
+  "/car-rental-goa/page": "app/car-rental-goa/page.js",
   "/_not-found/page": "app/_not-found/page.js",
-  "/corporate-cab-services/page": "app/corporate-cab-services/page.js",
-  "/taxi-service-delhi/page": "app/taxi-service-delhi/page.js"
+  "/blogs/self-drive-car-rental-noida-guide/page": "app/blogs/self-drive-car-rental-noida-guide/page.js",
+  "/taxi-service-ghaziabad/page": "app/taxi-service-ghaziabad/page.js"
 }

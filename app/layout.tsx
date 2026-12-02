@@ -4,9 +4,9 @@ import "./globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Grab Your Cab | Cab & Car Rental in Delhi NCR, Goa & Jewar Airport",
+  title: "Taxi & Self Drive Car Rental for Local & Outstation Travel | Grab Your Cab",
   description:
-    "Book taxis, self-drive cars, luxury cars, tempo travellers & buses across Delhi NCR, Goa and Noida International Airport (Jewar). 24/7 booking on WhatsApp.",
+    "Book taxis, self-drive cars, tempo travellers, luxury buses and special taxi services with Grab Your Cab for convenient local and outstation travel. 24/7 booking on WhatsApp.",
   icons: {
     icon: "/favicon.ico",
   },
