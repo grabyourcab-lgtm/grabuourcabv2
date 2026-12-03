@@ -11,7 +11,17 @@ import { StaticImageData } from "next/image";
 import firstBlogImg from "../images/first-blog.png"
 import secondBlogImg from "../images/second-blog.webp"
 import thirdBlogImg from "../images/third-blog.webp"
+import fourthBlogImg from "../images/fourth-blog.webp"
 export const blogs: Blog[] = [
+  {
+  slug: "tempo-traveller-on-rent-delhi-ncr-jewar-airport",
+  title: "Tempo Traveller on Rent in Delhi NCR and Jewar Airport",
+  excerpt: `Planning a family holiday, group outing, wedding, corporate movement or airport transfer? Grab Your Cab offers Tempo Traveller rental options across Delhi NCR, including Noida, Greater Noida, Noida Extension, Ghaziabad, Gurgaon and Meerut.`,
+  category: "Trip",
+  date: "03 Dec 2026",
+  thumbnail: fourthBlogImg,
+  readTime: "7 min read",
+},
   {
     slug: "self-drive-car-rental-noida-guide",
     title: "Self Drive Car Rental in Noida: How to Choose and Book the Right Car",
