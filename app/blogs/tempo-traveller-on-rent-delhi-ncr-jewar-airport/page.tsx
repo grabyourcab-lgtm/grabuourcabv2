@@ -6,8 +6,8 @@ import Header from '@/components/site/Header'
 import AuthorCard from '../components/AuthorCard'
 
 export const metadata: Metadata = {
-  "title": "Tempo Traveller on Rent in Delhi NCR & Jewar Airport | Grab Your Cab",
-  "description": "Book a Tempo Traveller on rent in Delhi NCR, Noida, Greater Noida, Ghaziabad, Gurgaon, Meerut and Jewar Airport. Choose regular, luxury and ultra-luxury travellers",
+  "title": "Tempo Traveller on Rent in Delhi NCR & Jewar Airport",
+  "description": "Book a Tempo Traveller on rent in Delhi NCR, Noida, Greater Noida, Ghaziabad, Gurgaon, Meerut and Jewar Airport. Choose regular, luxury and ultra-luxury travellers.",
   "keywords": "Tempo Traveller on Rent in Delhi NCR, Jewar Airport taxi, Noida International Airport cab, Tempo Traveller from Jewar Airport, airport pickup and drop, luxury Tempo Traveller, ultra-luxury Tempo Traveller, luxury caravan rental, vanity van rental.",
   "alternates": {
     "canonical": "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport"
