@@ -1,5 +1,8 @@
 {
-  "/page": "app/page.js",
-  "/blogs/page": "app/blogs/page.js",
-  "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": "app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js"
+  "/cab-service-gurgaon/page": "app/cab-service-gurgaon/page.js",
+  "/self-drive-car-rental-gurgaon/page": "app/self-drive-car-rental-gurgaon/page.js",
+  "/cab-service-noida/page": "app/cab-service-noida/page.js",
+  "/self-drive-car-rental-delhi/page": "app/self-drive-car-rental-delhi/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/self-drive-car-rental-noida/page": "app/self-drive-car-rental-noida/page.js"
 }

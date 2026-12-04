@@ -18,18 +18,16 @@ export const blogs: Blog[] = [
   title: "Tempo Traveller on Rent in Delhi NCR and Jewar Airport",
   excerpt: `Planning a family holiday, group outing, wedding, corporate movement or airport transfer? Grab Your Cab offers Tempo Traveller rental options across Delhi NCR, including Noida, Greater Noida, Noida Extension, Ghaziabad, Gurgaon and Meerut.`,
   category: "Trip",
-  date: "03 Dec 2026",
+  date: "30 Nov 2026",
   thumbnail: fourthBlogImg,
   readTime: "7 min read",
 },
   {
     slug: "self-drive-car-rental-noida-guide",
     title: "Self Drive Car Rental in Noida: How to Choose and Book the Right Car",
-    excerpt: `Delhi is surrounded by some of North India's most interesting travel destinations, making it easy to plan a refreshing
-break from everyday city life. Whether you are looking for a peaceful lakeside outing, a historical monument, a spiritual
-journey, a wildlife experience or a weekend escape, there are plenty of places to explore within a few hours of the capital.`,
+    excerpt: `If you are looking for an easy way to get around Noida without relying on drivers or public transport then a self drive car rental in Noida is something to consider. Eligible customers can rent a car based on the terms of the rental company.`,
     category: "Trip",
-    date: "04 Nov 2026",
+    date: "14 Nov 2026",
     thumbnail: thirdBlogImg,
     readTime: "4 min read",
   },
@@ -49,7 +47,7 @@ journey, a wildlife experience or a weekend escape, there are plenty of places t
 break from everyday city life. Whether you are looking for a peaceful lakeside outing, a historical monument, a spiritual
 journey, a wildlife experience or a weekend escape, there are plenty of places to explore within a few hours of the capital.`,
     category: "Trip",
-    date: "04 Nov 2026",
+    date: "28 Oct 2026",
     thumbnail: secondBlogImg,
     readTime: "4 min read",
   },

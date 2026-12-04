@@ -3,6 +3,7 @@ import Image from 'next/image'
 import fourthBlogImg from '../images/fourth-blog.webp'
 import Footer from '@/components/site/Footer'
 import Header from '@/components/site/Header'
+import AuthorCard from '../components/AuthorCard'
 
 export const metadata: Metadata = {
   "title": "Tempo Traveller on Rent in Delhi NCR & Jewar Airport | Grab Your Cab",
@@ -364,6 +365,11 @@ export default function Page() {
                 </details>
               ))}
             </div>
+            
+          </div>
+          <div className='flex justify-center items-center'>
+
+          <AuthorCard/>
           </div>
         </section>
       </main>
