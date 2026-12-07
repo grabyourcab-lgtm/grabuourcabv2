@@ -48,7 +48,8 @@ const css = `
 export default function RecentBlogs({ limit = 4 }: { limit?: number }) {
   const pathname = usePathname() // e.g. /blogs/self-drive-car-rental-diwali
   const currentSlug = pathname.split('/').filter(Boolean).pop()
-
+const isDetailPage = pathname.startsWith('/blogs/') && pathname !== '/blogs/'
+if (!isDetailPage) return null
   const recent = blogs.filter((b) => b.slug !== currentSlug).slice(0, limit)
   if (!recent.length) return null
 

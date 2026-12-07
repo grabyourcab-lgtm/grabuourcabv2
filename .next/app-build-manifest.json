@@ -16,40 +16,25 @@
       "static/chunks/main-app.js",
       "static/chunks/app/not-found.js"
     ],
-    "/taxi-service-delhi/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/taxi-service-delhi/page.js"
-    ],
     "/blogs/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/blogs/page.js"
-    ],
-    "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js"
     ],
     "/blogs/layout": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/blogs/layout.js"
     ],
-    "/_not-found/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/_not-found/page.js"
-    ],
-    "/blogs/best-places-to-visit-near-delhi-by-cab/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/blogs/best-places-to-visit-near-delhi-by-cab/page.js"
-    ],
     "/blogs/self-drive-car-rental-noida-guide/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/blogs/self-drive-car-rental-noida-guide/page.js"
+    ],
+    "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js"
     ]
   }
 }
