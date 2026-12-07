@@ -23,7 +23,7 @@ export const SERVICES = [
 export const SERVICE_TABS = ["All", "Taxi", "Self Drive", "Luxury", "Group"];
 // for "Where we drive" section 
 export const CITIES = [
-  { name: "Delhi NCR", slug: "taxi-service-delhi", img: "/images/city-delhi.jpg", pill: "Most Popular", cabs: "260+ cabs",
+  { name: "Delhi", slug: "taxi-service-delhi", img: "/images/city-delhi.jpg", pill: "Most Popular", cabs: "260+ cabs",
     blurb: "Delhi, Noida, Gurgaon, Ghaziabad & Faridabad — cabs anywhere, any hour." },
   { name: "Goa", slug: "car-rental-goa", img: "/images/city-goa.jpg", pill: "Beaches", cabs: "120+ cabs",
     blurb: "North to South Goa — beach hops, resorts & sightseeing on your schedule." },

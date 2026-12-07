@@ -29,18 +29,6 @@ import {
 import Header from '@/components/site/Header'
 import Footer from '@/components/site/Footer'
 
-// const services = [
-//   { icon: Car, title: 'Self Drive Car Rental', desc: 'Keys in your hand, freedom on your terms.' },
-//   { icon: Navigation, title: 'Taxi Services', desc: 'Reliable rides across every city we serve.' },
-//   { icon: Sparkles, title: 'Luxury Car Rental', desc: 'Premium vehicles for the moments that matter.' },
-//   { icon: Briefcase, title: 'Corporate Transportation', desc: 'Dependable mobility built for business.' },
-//   { icon: Plane, title: 'Airport Transfers', desc: 'On-time pickups and drops, every time.' },
-//   { icon: Truck, title: 'Tempo Traveller Rental', desc: 'Spacious rides for groups on the move.' },
-//   { icon: Tent, title: 'Caravan Rental', desc: 'A home on wheels for the open road.' },
-//   { icon: Bus, title: 'Luxury Bus Rental', desc: 'Comfortable travel for larger gatherings.' },
-//   { icon: Heart, title: 'Wedding & Event Transportation', desc: 'Beautifully arranged rides for special days.' },
-//   { icon: Users, title: 'Group & Outstation Travel', desc: 'Well-planned journeys, near or far.' },
-// ]
 
 const services = [
   { image: '/taxi-services/self-drive.jpeg', title: 'Self Drive Car Rental', desc: 'Keys in your hand, freedom on your terms.' },
@@ -114,62 +102,44 @@ const AboutPage = () => {
     <Header/>
     <div>
       {/* ---------- Page hero ---------- */}
-      {/* <section className="page-hero">
-        <div className="container">
-          <div className="crumbs">
-            <a href="/">Home</a>
-            <ChevronRight className="ic" style={{ width: 12, height: 12 }} />
-            <b>About Us</b>
-          </div>
-          <span className="eyebrow">Who We Are</span>
-          <h1>Doorstep to the Skies, We Take You Everywhere</h1>
-          <p className="lead">
-            Grab Your Cab is India&rsquo;s trusted mobility partner &mdash; built on the belief that
-            every journey, big or small, deserves reliability, safety and a personal touch.
-          </p>
-          <div className="hero-ctas" style={{ marginTop: 22 }}>
-            <a href="/contact" className="btn btn-amber">Get In Touch</a>
-            <a href="/" className="btn btn-ghost">Explore Services</a>
-          </div>
-        </div>
-      </section> */}
-      <section
+<section
   className="page-hero"
   style={{
-    backgroundImage:
-      "url('/services/about-us.jpeg')",
+    backgroundImage: "url('/services/about-us.jpeg')",
     backgroundSize: "cover",
-    backgroundPosition: "",
+    backgroundPosition: "center",
     backgroundRepeat: "no-repeat",
-     
     position: "relative",
     minHeight: "420px",
     width: "100%",
     display: "flex",
     flexDirection: "column",
     justifyContent: "center",
+    overflow: "hidden",
   }}
 >
-  <div className="container">
+  {/* dark overlay */}
+  <div
+    style={{
+      position: "absolute",
+      inset: 0,
+      background: "rgba(0,0,0,.55)",
+      zIndex: 0,
+    }}
+  />
+
+  <div className="container" style={{ position: "relative", zIndex: 1 }}>
     <div className="crumbs">
-      <a style={{
-        color:"black"
-      }} href="/">Home</a>
+      <a style={{ color: "#fff" }} href="/">Home</a>
       <ChevronRight className="ic" style={{ width: 12, height: 12 }} />
       <b>About Us</b>
     </div>
 
-    {/* <span className="eyebrow">Who We Are</span> */}
+    <h1 style={{ color: "white" }}>Your Trusted Mobility Partner in India</h1>
 
-    <h1 style={{
-      color:"white"
-    }}> Your Trusted Mobility Partner in India</h1>
-
-    <p style={{
-      color:"white"
-    }} className="lead">
-      Grab Your Cab is India&rsquo;s trusted mobility partner, built on the belief <br/> that
-      every journey, big or small, deserves reliability, safety and a <br/> personal touch.
+    <p style={{ color: "white" }} className="lead">
+      Grab Your Cab is India&rsquo;s trusted mobility partner, built on the belief <br /> that
+      every journey, big or small, deserves reliability, safety and a <br /> personal touch.
     </p>
 
     <div className="hero-ctas" style={{ marginTop: 22 }}>
@@ -178,6 +148,7 @@ const AboutPage = () => {
     </div>
   </div>
 </section>
+
         {/* ---------- Founder story ---------- */}
       <section className="sec">
         <div className="container">

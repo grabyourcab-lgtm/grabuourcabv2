@@ -220,13 +220,7 @@ export default async function Home() {
       {/* BROWSE BY MAKE */}
       <BrandsSection cars={cars} />
       <WelcomeSection/>
-      <BlogsSection
-  limit={3}
-  showHeading
-  showViewAll
-  eyebrow="From Our Blog"
-  title="Latest Blogs & Guides"
-/>
+      
       <CitiesGrid/>
       {/* SERVICES */}
       <div className="sec grey" style={{ padding: 0 }}><ServicesSection /></div>
@@ -350,7 +344,13 @@ export default async function Home() {
           </div>
         </div>
       </section>
-
+            <BlogsSection
+  limit={3}
+  showHeading
+  showViewAll
+  eyebrow="From Our Blog"
+  title="Latest Blogs & Guides"
+/>
       <Footer />
     </>
   );

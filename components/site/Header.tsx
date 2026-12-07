@@ -213,7 +213,7 @@ export default function Header() {
             )}
           </div>
 
-          <Link href="/about-us" onClick={() => setOpen(false)}>Blogs</Link>
+          <Link href="/blogs" onClick={() => setOpen(false)}>Blogs</Link>
           <Link href="/about-us" onClick={() => setOpen(false)}>About Us</Link>
           <Link href="/contact" onClick={() => setOpen(false)}>Contact Us</Link>
 

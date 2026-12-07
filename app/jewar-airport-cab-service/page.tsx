@@ -1,5 +1,4 @@
 
-
 // import Footer from "@/components/site/Footer";
 // import Header from "@/components/site/Header";
 // import type { Metadata } from "next";
@@ -12,7 +11,7 @@
 //     "Noida International Airport Taxi and car rental | Jewar Airport self drive cars & Cabs |",
 //   description:
 //     "Book taxi, cab and self-drive car rentals for Noida International Airport (Jewar Airport). Reliable airport transfers across Delhi NCR.",
-//     alternates: {
+//   alternates: {
 //     canonical: "/jewar-airport-cab-service",
 //   },
 // };
@@ -70,6 +69,38 @@
 // .loc-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 // .loc-pills span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
 //   border-radius:3px;padding:6px 12px;font-size:12px;font-weight:600;color:#fff}
+
+// /* ---- Jewar hero banner (image on desktop + mobile) ---- */
+// .jewar-hero{
+//   background-color:var(--slate);
+//   background-image:url('/banners/jewar-page.png');
+//   background-repeat:no-repeat;
+//   background-size:cover;
+//   background-position:center center;
+//   position:relative;
+//   width:100%;
+//   height:60vh;
+//   display:flex;
+//   align-items:center;
+//   justify-content:flex-start;
+//   overflow:hidden;
+// }
+// /* overlay: desktop pe hidden, sirf mobile pe visible */
+// .jewar-hero .hero-overlay{
+//   display:none;
+//   position:absolute;
+//   inset:0;
+//   background:rgba(0,0,0,.55);
+//   z-index:0;
+// }
+// .jewar-hero .container{position:relative;z-index:1}
+// /* desktop text color (black) */
+// .jewar-hero .crumbs,
+// .jewar-hero .crumbs a,
+// .jewar-hero .crumbs span,
+// .jewar-hero .crumbs b,
+// .jewar-hero h1{color:#000}
+// .page-hero.jewar-hero h1{font-size:30px}
 
 // /* SEO content blocks */
 // .seo-wrap{max-width:840px}
@@ -153,6 +184,29 @@
 //   .garage-map{min-height:240px}
 //   .garage-map iframe{min-height:240px}
 //   .info-block .ico{width:42px;height:42px}
+// }
+
+// /* ---- MOBILE ONLY: banner image visible + dark overlay ON + white text ---- */
+// @media (max-width: 767px) {
+//   .jewar-hero{
+//     height:auto;
+//     min-height:50vh;
+//     padding:40px 0;
+//     background-size:cover;
+//     background-position:center center;
+//   }
+
+//   .jewar-hero .hero-overlay{
+//     display:block;
+//   }
+
+//   .jewar-hero h1,
+//   .jewar-hero .crumbs,
+//   .jewar-hero .crumbs a,
+//   .jewar-hero .crumbs span,
+//   .jewar-hero .crumbs b{
+//     color:#fff !important;
+//   }
 // }
 // `;
 
@@ -320,57 +374,22 @@
 //       <Header />
 
 //       {/* ---------- HERO ---------- */}
-//       <section className="page-hero"  style={{
-//           backgroundImage:"url('/banners/jewar-page.png')",
-//          backgroundRepeat: "no-repeat",
-//     backgroundSize: "cover",
-//     backgroundPosition: "center",
-//     position: "relative",
-//     width: "100%",
-//     height: "60vh",
-//     display: "flex",
-//     alignItems: "center",
-//     justifyContent: "flex-start",
-//         }}>
-//            {/* <div
-//     style={{
-//       position: "absolute",
-//       inset: 0,
-//       background: "rgba(0, 0, 0, 0.45)",
-//       zIndex: 0,
-//       pointerEvents: "none",
-//     }}
-//   ></div> */}
-//         <div className="container" style={{
-//     position: "relative",
-//     zIndex: 1,
-//   }}>
+//       <section className="page-hero jewar-hero">
+//         {/* Overlay: desktop pe hidden, sirf mobile pe visible (CSS se control) */}
+//         <div className="hero-overlay" />
+
+//         <div className="container">
 //           <div className="crumbs">
-//             <Link href="/"  style={{
-//                 color:"black"
-//               }}>Home</Link>
+//             <Link href="/">Home</Link>
 //             <span>/</span>
-//             <b  style={{
-//                 color:"black"
-//               }}>Noida International Airport Taxi</b>
+//             <b>Noida International Airport Taxi</b>
 //           </div>
-//           {/* <span className="eyebrow">Noida International Airport · Jewar</span> */}
-//           <h1 style={{
-//             fontSize:30,
-//             color:"black"
-//           }}>Noida International Airport, <br/> Jewar Cab  Service  for <br/>  Easy Airport Transfers</h1>
-//           {/* <p className="lead">
-//             Grab Your Cab offers a reliable and timely Noida International Airport taxi service
-//             for the passengers who are looking to catch a flight from Noida International Airport
-//             or to reach there. Whether you need an airport drop for Noida International airport,
-//             Jewar, or a pickup at the airport after your landing or need to catch an airport
-//             transfer from another city, you'll be able to pick the best cab options as per you
-//             need for all your travel need. One may also book a one way wab or local or outstation
-//             cab from airport.
-//           </p> */}
-//           <div style={{
-//             fontSize:10
-//           }} className="hero-ctas">
+
+//           <h1>
+//             Noida International Airport, <br /> Jewar Cab Service for <br /> Easy Airport Transfers
+//           </h1>
+
+//           <div className="hero-ctas">
 //             <a href="https://wa.me/917522817555" className="btn btn-wa">
 //               Book on WhatsApp
 //             </a>
@@ -378,14 +397,6 @@
 //               Call to Book
 //             </a>
 //           </div>
-//           {/* <div className="loc-pills">
-//             <span>Noida</span>
-//             <span>Greater Noida</span>
-//             <span>Delhi</span>
-//             <span>Gurgaon</span>
-//             <span>Ghaziabad</span>
-//             <span>Meerut</span>
-//           </div> */}
 //         </div>
 //       </section>
 
@@ -550,7 +561,6 @@
 //               </p>
 //             </div>
 //           </div>
-          
 //         </div>
 //       </section>
 
@@ -605,7 +615,9 @@
 //           </div>
 //         </div>
 //       </section>
-//  <OtherServices current="jewar-airport-cab-service"/>
+
+//       <OtherServices current="jewar-airport-cab-service" />
+
 //       {/* ---------- OUR OFFICE / LOCATION ---------- */}
 //       <section className="sec grey">
 //         <div className="container">
@@ -641,9 +653,7 @@
 //                 </span>
 //                 <div>
 //                   <h3>Our Location</h3>
-//                   <p>
-//                     Front of primary school, Kishorpur, Greater Noida, Uttar Pradesh 203135
-//                   </p>
+//                   <p>Front of primary school, Kishorpur, Greater Noida, Uttar Pradesh 203135</p>
 //                 </div>
 //               </div>
 
@@ -664,7 +674,7 @@
 //           </div>
 //         </div>
 //       </section>
-     
+
 //       <Footer />
 //     </>
 //   );
@@ -1038,9 +1048,56 @@ const faqs = [
   },
 ];
 
+/* ---------- JSON-LD SCHEMA ---------- */
+const schemaJson = (data: object) => ({
+  __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+});
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://www.grabyourcab.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Jewar Airport Cab Service",
+      item: "https://www.grabyourcab.com/jewar-airport-cab-service",
+    },
+  ],
+};
+
+// Generated from the `faqs` array so page and schema always stay in sync
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: f.a,
+    },
+  })),
+};
+
 export default function NoidaInternationalAirportTaxiPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={schemaJson(breadcrumbSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={schemaJson(faqSchema)}
+      />
+
       <style dangerouslySetInnerHTML={{ __html: pageCss }} />
       <Header />
 
