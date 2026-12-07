@@ -1,5 +1,9 @@
 {
   "/page": "app/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/taxi-service-delhi/page": "app/taxi-service-delhi/page.js",
   "/blogs/page": "app/blogs/page.js",
-  "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": "app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js"
+  "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": "app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js",
+  "/blogs/self-drive-car-rental-noida-guide/page": "app/blogs/self-drive-car-rental-noida-guide/page.js",
+  "/blogs/best-places-to-visit-near-delhi-by-cab/page": "app/blogs/best-places-to-visit-near-delhi-by-cab/page.js"
 }
