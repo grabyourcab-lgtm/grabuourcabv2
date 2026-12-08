@@ -16,55 +16,20 @@
       "static/chunks/main-app.js",
       "static/chunks/app/not-found.js"
     ],
-    "/blogs/page": [
+    "/taxi-service-ghaziabad/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/blogs/page.js"
+      "static/chunks/app/taxi-service-ghaziabad/page.js"
     ],
-    "/blogs/layout": [
+    "/car-rent-faridabad/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/blogs/layout.js"
+      "static/chunks/app/car-rent-faridabad/page.js"
     ],
-    "/_not-found/page": [
+    "/car-rental-goa/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/_not-found/page.js"
-    ],
-    "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js"
-    ],
-    "/blogs/self-drive-car-rental-noida-guide/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/blogs/self-drive-car-rental-noida-guide/page.js"
-    ],
-    "/taxi-service-greater-noida/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/taxi-service-greater-noida/page.js"
-    ],
-    "/jewar-airport-cab-service/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/jewar-airport-cab-service/page.js"
-    ],
-    "/taxi-service-delhi/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/taxi-service-delhi/page.js"
-    ],
-    "/about-us/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/about-us/page.js"
-    ],
-    "/about-us/layout": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/about-us/layout.js"
+      "static/chunks/app/car-rental-goa/page.js"
     ],
     "/tempo-traveller-rent/page": [
       "static/chunks/webpack.js",
@@ -75,16 +40,6 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/luxury-car-rental/page.js"
-    ],
-    "/corporate-cab-services/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/corporate-cab-services/page.js"
-    ],
-    "/cab-service-gurgaon/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/cab-service-gurgaon/page.js"
     ]
   }
 }

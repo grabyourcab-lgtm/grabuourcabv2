@@ -1,3 +1,5 @@
+
+
 // import Footer from "@/components/site/Footer";
 // import Header from "@/components/site/Header";
 // import type { Metadata } from "next";
@@ -67,6 +69,37 @@
 // .loc-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 // .loc-pills span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
 //   border-radius:3px;padding:6px 12px;font-size:12px;font-weight:600;color:#fff}
+
+// /* ---- Faridabad hero banner (image on desktop + mobile) ---- */
+// .faridabad-hero{
+//   background-color:var(--slate);
+//   background-image:url('/banners/faridabad-page.png');
+//   background-repeat:no-repeat;
+//   background-size:cover;
+//   background-position:center center;
+//   position:relative;
+//   width:100%;
+//   height:60vh;
+//   display:flex;
+//   align-items:center;
+//   justify-content:flex-start;
+//   overflow:hidden;
+// }
+// /* overlay: desktop pe hidden, sirf mobile pe visible */
+// .faridabad-hero .hero-overlay{
+//   display:none;
+//   position:absolute;
+//   inset:0;
+//   background:rgba(0,0,0,.55);
+//   z-index:0;
+// }
+// .faridabad-hero .container{position:relative;z-index:1}
+// /* desktop text color (black) */
+// .faridabad-hero .crumbs,
+// .faridabad-hero .crumbs a,
+// .faridabad-hero .crumbs span,
+// .faridabad-hero .crumbs b,
+// .faridabad-hero h1{color:#000}
 
 // /* SEO content blocks */
 // .seo-wrap{max-width:840px}
@@ -202,6 +235,29 @@
 //   .garage-map iframe{min-height:240px}
 //   .info-block .ico{width:42px;height:42px}
 // }
+
+// /* ---- MOBILE ONLY: banner image visible + dark overlay ON + white text ---- */
+// @media (max-width: 767px) {
+//   .faridabad-hero{
+//     height:auto;
+//     min-height:50vh;
+//     padding:40px 0;
+//     background-size:cover;
+//     background-position:center center;
+//   }
+
+//   .faridabad-hero .hero-overlay{
+//     display:block;
+//   }
+
+//   .faridabad-hero h1,
+//   .faridabad-hero .crumbs,
+//   .faridabad-hero .crumbs a,
+//   .faridabad-hero .crumbs span,
+//   .faridabad-hero .crumbs b{
+//     color:#fff !important;
+//   }
+// }
 // `;
 
 // const fleetTypes = [
@@ -293,64 +349,29 @@
 //       <Header />
 
 //       {/* ---------- HERO ---------- */}
-//       <section className="page-hero"
-//         style={{
-//           backgroundImage:"url('/banners/faridabad-page.png')",
-//          backgroundRepeat: "no-repeat",
-//     backgroundSize: "cover",
-//     backgroundPosition: "center",
-//     position: "relative",
-//     width: "100%",
-//     height: "60vh",
-//     display: "flex",
-//     alignItems: "center",
-//     justifyContent: "flex-start",
-//         }}
-//       >
-//             {/* Optional dark overlay for text readability */}
-//   {/* <div
-//     style={{
-//       position: "absolute",
-//       inset: 0,
-//       background: "rgba(0, 0, 0, 0.45)",
-//       zIndex: 0,
-//       pointerEvents: "none",
-//     }}
-//   ></div> */}
-//         <div className="container" style={{
-//     position: "relative",
-//     zIndex: 1,
-//   }}>
+//       <section className="page-hero faridabad-hero">
+//         {/* Overlay: desktop pe hidden, sirf mobile pe visible (CSS se control) */}
+//         <div className="hero-overlay" />
+
+//         <div className="container">
 //           <div className="crumbs">
-//             <Link href="/"  style={{
-//                 color:"black"
-//               }}>Home</Link>
+//             <Link href="/">Home</Link>
 //             <span>/</span>
-//             <b  style={{
-//                 color:"black"
-//               }}>Car on Rent in Faridabad</b>
+//             <b>Car on Rent in Faridabad</b>
 //           </div>
-//           {/* <span className="eyebrow">Faridabad · Self Drive &amp; Rental Cars</span> */}
-//           <h1 style={{
-//             color:"black"
-//           }}>Car on Rent in Faridabad -<br/> Self Drive &amp; Rental Cars</h1>
-//           {/* <p className="lead">
-//             Grab Your Cab offers easy car on rent in Faridabad for local travel, outstation visit, Airport transfer from Faridabad to Noida International Airport, Jewar or Indira Gandhi International Airport, New Delhi, One way Cab, Luxury Car rental for Wedding or special occasion, Tempo Travelers for group tour or luxury bus for Corporate or Pilgrimage tours.
-//           </p> */}
+
+//           <h1>
+//             Car on Rent in Faridabad -<br /> Self Drive &amp; Rental Cars
+//           </h1>
+
 //           <div className="hero-ctas">
-//             <a href="https://wa.me/9175228 17555" className="btn btn-wa">
+//             <a href="https://wa.me/917522817555" className="btn btn-wa">
 //               Book on WhatsApp
 //             </a>
 //             <a href="tel:+917522817555" className="btn btn-ghost">
 //               Call to Book
 //             </a>
 //           </div>
-//           {/* <div className="loc-pills">
-//             <span>Faridabad</span>
-//             <span>Delhi NCR</span>
-//             <span>Noida Airport</span>
-//             <span>Delhi Airport</span>
-//           </div> */}
 //         </div>
 //       </section>
 
@@ -554,99 +575,145 @@
 //               </p>
 //             </div>
 //           </div>
-//             <div style={{ margin: "0 0 30px" }}>
-//   <h3 style={{ fontFamily: "Poppins, Inter, sans-serif", fontSize: 19, fontWeight: 700, color: "#212529", margin: "0 0 6px" }}>
-//     Car Rent Faridabad Rates (8 Hours / 80 Kms)
-//   </h3>
-//   <p style={{ color: "#666", fontSize: 13.5, margin: "0 0 14px" }}>
-//     Every vehicle below is priced for a package of 8 hours and 80 kms.
-//   </p>
 
-//   <div style={{ overflow: "auto", maxHeight: 560, border: "1px solid #e1e1e1", borderRadius: 6, background: "#fff" }}>
-//     <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 760, fontFamily: "Inter, 'Segoe UI', Roboto, Arial, sans-serif" }}>
-//       <thead>
-//         <tr>
-//           {["S.No", "Vehicle", "Model", "Package", "Fuel", "Color", "Sunroof", "Price"].map((h) => (
-//             <th
-//               key={h}
+//           <div style={{ margin: "0 0 30px" }}>
+//             <h3
 //               style={{
-//                 background: "#33414f", color: "#fff", padding: "14px 16px",
-//                 textAlign: h === "Price" ? "right" : "left",
-//                 fontFamily: "Poppins, Inter, sans-serif", fontWeight: 600, fontSize: 13.5,
-//                 textTransform: "uppercase", letterSpacing: ".03em", whiteSpace: "nowrap",
-//                 position: "sticky", top: 0,
+//                 fontFamily: "Poppins, Inter, sans-serif",
+//                 fontSize: 19,
+//                 fontWeight: 700,
+//                 color: "#212529",
+//                 margin: "0 0 6px",
 //               }}
 //             >
-//               {h}
-//             </th>
-//           ))}
-//         </tr>
-//       </thead>
-//       <tbody>
-//         {[
-//           ["Wagon R", 2026, "CNG", "White", "No", 1800],
-//           ["Swift Dezire", 2026, "CNG", "White", "No", 1800],
-//           ["Hyundai Aura", 2025, "CNG", "White", "No", 1800],
-//           ["Toyota Corolla Altis", 2014, "CNG", "White", "No", 2000],
-//           ["Tata Nexon", 2025, "CNG", "White", "No", 2000],
-//           ["Maruti Breeza", 2020, "Diesel", "White", "No", 2200],
-//           ["Honda City", 2018, "Petrol", "White", "No", 2200],
-//           ["Maruti Ertiga", 2026, "CNG/Petrol", "White", "No", 2500],
-//           ["Kia Carrens", 2025, "Petrol", "White", "No", 3000],
-//           ["Kia Clavis", 2025, "Diesel", "White", "No", 3200],
-//           ["MG Hector Plus", 2020, "Petrol", "Black", "Yes", 3500],
-//           ["Toyota Innova Crysta", 2026, "Diesel", "White", "No", 3500],
-//           ["Tata Safari", 2022, "Diesel", "White", "No", 4000],
-//           ["Mahindra Scorpio Classic", 2025, "Diesel", "Black", "No", 5000],
-//           ["Mahindra Scorpio N", 2026, "Petrol", "Black", "No", 5000],
-//           ["Mahindra Scorpio N", 2023, "Petrol", "White", "No", 5000],
-//           ["Mahindra XUV 700", 2024, "Petrol", "White", "No", 5500],
-//           ["Mahindra Thar", 2025, "Diesel", "White", "No", 5500],
-//           ["Mahindra Thar", 2024, "Petrol", "White", "No", 5500],
-//           ["Innova Hycross", 2025, "Hybrid", "White", "No", 5500],
-//           ["Ford Endeavour", 2022, "Diesel", "White", "No", 10000],
-//           ["Toyota Fortuner", 2025, "Petrol", "White", "No", 9000],
-//           ["Toyota Fortuner Legender", 2023, "Diesel", "White", "No", 10000],
-//           ["Audi A3", 2022, "Diesel", "White", "Yes", 13000],
-//           ["Audi A4", 2022, "Diesel", "White", "Yes", 14000],
-//           ["Mercedes C Class", 2023, "Petrol", "White", "Yes", 15000],
-//           ["Mercedes C 220", 2020, "Petrol", "White", "Yes", 15000],
-//           ["Audi A3 Convertible", 2023, "Petrol", "White", "Yes", 16000],
-//           ["Mercedes GLC 200", 2023, "Petrol", "White", "Yes", 16000],
-//           ["Jaguar XF", 2020, "Petrol", "White", "Yes", 16000],
-//           ["BMW 5 Series", 2021, "Petrol", "White", "Yes", 18000],
-//           ["Mercedes 300 Convertible", 2023, "Petrol", "White", "Yes", 20000],
-//           ["Vintage Wedding Car", 1950, "Petrol", "White", "Yes", 20000],
-//           ["Range Rover", 2021, "Petrol", "White", "Yes", 25000],
-//           ["Mercedes G Wagon", 2024, "Petrol", "White", "Yes", 25000],
-//           ["Defender", 2026, "Petrol", "White", "Yes", 40000],
-//           ["Hummer", 2020, "Petrol", "White", "Yes", 150000],
-//           ["Rolls Royce", 2024, "Petrol", "White", "Yes", 150000],
-//         ].map((r, i) => {
-//           const cell = { padding: "12px 16px", borderTop: "1px solid #e1e1e1", color: "#444", fontSize: 14, whiteSpace: "nowrap" as const };
-//           return (
-//             <tr key={i} style={{ background: i % 2 ? "#f5f5f5" : "#fff" }}>
-//               <td style={cell}>{i + 1}</td>
-//               <td style={{ ...cell, fontWeight: 700, color: "#212529", fontFamily: "Poppins, Inter, sans-serif" }}>{r[0]}</td>
-//               <td style={cell}>{r[1]}</td>
-//               <td style={cell}>8 hrs, 80 kms</td>
-//               <td style={cell}>{r[2]}</td>
-//               <td style={cell}>{r[3]}</td>
-//               <td style={cell}>{r[4]}</td>
-//               <td style={{ ...cell, textAlign: "right", fontWeight: 700, color: "#9f1c33" }}>
-//                 ₹{Number(r[5]).toLocaleString("en-IN")}
-//               </td>
-//             </tr>
-//           );
-//         })}
-//       </tbody>
-//     </table>
-//   </div>
+//               Car Rent Faridabad Rates (8 Hours / 80 Kms)
+//             </h3>
+//             <p style={{ color: "#666", fontSize: 13.5, margin: "0 0 14px" }}>
+//               Every vehicle below is priced for a package of 8 hours and 80 kms.
+//             </p>
 
-//   <p style={{ color: "#888", fontSize: 12.5, marginTop: 10 }}>
-//     Prices are for the 8 hours / 80 kms package. Tolls, parking and extra hours or kms are charged separately.
-//   </p>
-// </div>
+//             <div
+//               style={{
+//                 overflow: "auto",
+//                 maxHeight: 560,
+//                 border: "1px solid #e1e1e1",
+//                 borderRadius: 6,
+//                 background: "#fff",
+//               }}
+//             >
+//               <table
+//                 style={{
+//                   width: "100%",
+//                   borderCollapse: "collapse",
+//                   minWidth: 760,
+//                   fontFamily: "Inter, 'Segoe UI', Roboto, Arial, sans-serif",
+//                 }}
+//               >
+//                 <thead>
+//                   <tr>
+//                     {["S.No", "Vehicle", "Model", "Package", "Fuel", "Color", "Sunroof", "Price"].map((h) => (
+//                       <th
+//                         key={h}
+//                         style={{
+//                           background: "#33414f",
+//                           color: "#fff",
+//                           padding: "14px 16px",
+//                           textAlign: h === "Price" ? "right" : "left",
+//                           fontFamily: "Poppins, Inter, sans-serif",
+//                           fontWeight: 600,
+//                           fontSize: 13.5,
+//                           textTransform: "uppercase",
+//                           letterSpacing: ".03em",
+//                           whiteSpace: "nowrap",
+//                           position: "sticky",
+//                           top: 0,
+//                         }}
+//                       >
+//                         {h}
+//                       </th>
+//                     ))}
+//                   </tr>
+//                 </thead>
+//                 <tbody>
+//                   {[
+//                     ["Wagon R", 2026, "CNG", "White", "No", 1800],
+//                     ["Swift Dezire", 2026, "CNG", "White", "No", 1800],
+//                     ["Hyundai Aura", 2025, "CNG", "White", "No", 1800],
+//                     ["Toyota Corolla Altis", 2014, "CNG", "White", "No", 2000],
+//                     ["Tata Nexon", 2025, "CNG", "White", "No", 2000],
+//                     ["Maruti Breeza", 2020, "Diesel", "White", "No", 2200],
+//                     ["Honda City", 2018, "Petrol", "White", "No", 2200],
+//                     ["Maruti Ertiga", 2026, "CNG/Petrol", "White", "No", 2500],
+//                     ["Kia Carrens", 2025, "Petrol", "White", "No", 3000],
+//                     ["Kia Clavis", 2025, "Diesel", "White", "No", 3200],
+//                     ["MG Hector Plus", 2020, "Petrol", "Black", "Yes", 3500],
+//                     ["Toyota Innova Crysta", 2026, "Diesel", "White", "No", 3500],
+//                     ["Tata Safari", 2022, "Diesel", "White", "No", 4000],
+//                     ["Mahindra Scorpio Classic", 2025, "Diesel", "Black", "No", 5000],
+//                     ["Mahindra Scorpio N", 2026, "Petrol", "Black", "No", 5000],
+//                     ["Mahindra Scorpio N", 2023, "Petrol", "White", "No", 5000],
+//                     ["Mahindra XUV 700", 2024, "Petrol", "White", "No", 5500],
+//                     ["Mahindra Thar", 2025, "Diesel", "White", "No", 5500],
+//                     ["Mahindra Thar", 2024, "Petrol", "White", "No", 5500],
+//                     ["Innova Hycross", 2025, "Hybrid", "White", "No", 5500],
+//                     ["Ford Endeavour", 2022, "Diesel", "White", "No", 10000],
+//                     ["Toyota Fortuner", 2025, "Petrol", "White", "No", 9000],
+//                     ["Toyota Fortuner Legender", 2023, "Diesel", "White", "No", 10000],
+//                     ["Audi A3", 2022, "Diesel", "White", "Yes", 13000],
+//                     ["Audi A4", 2022, "Diesel", "White", "Yes", 14000],
+//                     ["Mercedes C Class", 2023, "Petrol", "White", "Yes", 15000],
+//                     ["Mercedes C 220", 2020, "Petrol", "White", "Yes", 15000],
+//                     ["Audi A3 Convertible", 2023, "Petrol", "White", "Yes", 16000],
+//                     ["Mercedes GLC 200", 2023, "Petrol", "White", "Yes", 16000],
+//                     ["Jaguar XF", 2020, "Petrol", "White", "Yes", 16000],
+//                     ["BMW 5 Series", 2021, "Petrol", "White", "Yes", 18000],
+//                     ["Mercedes 300 Convertible", 2023, "Petrol", "White", "Yes", 20000],
+//                     ["Vintage Wedding Car", 1950, "Petrol", "White", "Yes", 20000],
+//                     ["Range Rover", 2021, "Petrol", "White", "Yes", 25000],
+//                     ["Mercedes G Wagon", 2024, "Petrol", "White", "Yes", 25000],
+//                     ["Defender", 2026, "Petrol", "White", "Yes", 40000],
+//                     ["Hummer", 2020, "Petrol", "White", "Yes", 150000],
+//                     ["Rolls Royce", 2024, "Petrol", "White", "Yes", 150000],
+//                   ].map((r, i) => {
+//                     const cell = {
+//                       padding: "12px 16px",
+//                       borderTop: "1px solid #e1e1e1",
+//                       color: "#444",
+//                       fontSize: 14,
+//                       whiteSpace: "nowrap" as const,
+//                     };
+//                     return (
+//                       <tr key={i} style={{ background: i % 2 ? "#f5f5f5" : "#fff" }}>
+//                         <td style={cell}>{i + 1}</td>
+//                         <td
+//                           style={{
+//                             ...cell,
+//                             fontWeight: 700,
+//                             color: "#212529",
+//                             fontFamily: "Poppins, Inter, sans-serif",
+//                           }}
+//                         >
+//                           {r[0]}
+//                         </td>
+//                         <td style={cell}>{r[1]}</td>
+//                         <td style={cell}>8 hrs, 80 kms</td>
+//                         <td style={cell}>{r[2]}</td>
+//                         <td style={cell}>{r[3]}</td>
+//                         <td style={cell}>{r[4]}</td>
+//                         <td style={{ ...cell, textAlign: "right", fontWeight: 700, color: "#9f1c33" }}>
+//                           ₹{Number(r[5]).toLocaleString("en-IN")}
+//                         </td>
+//                       </tr>
+//                     );
+//                   })}
+//                 </tbody>
+//               </table>
+//             </div>
+
+//             <p style={{ color: "#888", fontSize: 12.5, marginTop: 10 }}>
+//               Prices are for the 8 hours / 80 kms package. Tolls, parking and extra hours or kms are charged separately.
+//             </p>
+//           </div>
 //         </div>
 //       </section>
 
@@ -766,7 +833,8 @@
 //           </div>
 //         </div>
 //       </section> */}
-//       <OtherServices current="car-rent-faridabad"/>
+
+//       <OtherServices current="car-rent-faridabad" />
 //       <Footer />
 //     </>
 //   );
@@ -1114,10 +1182,82 @@ const faqs = [
   },
 ];
 
+/* ---------- JSON-LD SCHEMA ---------- */
+const breadcrumbSchema = {
+  "@context": "https://schema.org/",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://www.grabyourcab.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Car on Rent in Faridabad",
+      item: "https://www.grabyourcab.com/car-rent-faridabad",
+    },
+  ],
+};
+
+const productSchema = {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  name: "Car on Rent in Faridabad",
+  image: "https://www.grabyourcab.com/banners/faridabad-page.png",
+  description:
+    "Grab Your Cab offers easy car on rent in Faridabad for local travel, outstation visit, Airport transfer from Faridabad to Noida International Airport, Jewar or Indira Gandhi International Airport, New Delhi, One way Cab, Luxury Car rental for Wedding or special occasion, Tempo Travelers for group tour or luxury bus for Corporate or Pilgrimage tours.",
+  brand: {
+    "@type": "Brand",
+    name: "Grab Your Cab",
+  },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.6",
+    bestRating: "5",
+    worstRating: "1",
+    ratingCount: "31",
+  },
+};
+
+// FAQ schema = same Q&As as the visible FAQ
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+
+const jsonLd = (data: object) => ({
+  __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+});
+
 export default function CarOnRentInFaridabadPage() {
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: pageCss }} />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(productSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(faqSchema)}
+      />
+
       <Header />
 
       {/* ---------- HERO ---------- */}

@@ -1,10 +1,8 @@
 {
   "/page": "app/page.js",
-  "/_not-found/page": "app/_not-found/page.js",
-  "/taxi-service-delhi/page": "app/taxi-service-delhi/page.js",
-  "/tempo-traveller-rent/page": "app/tempo-traveller-rent/page.js",
   "/luxury-car-rental/page": "app/luxury-car-rental/page.js",
-  "/cab-service-gurgaon/page": "app/cab-service-gurgaon/page.js",
-  "/corporate-cab-services/page": "app/corporate-cab-services/page.js",
-  "/about-us/page": "app/about-us/page.js"
+  "/taxi-service-ghaziabad/page": "app/taxi-service-ghaziabad/page.js",
+  "/car-rent-faridabad/page": "app/car-rent-faridabad/page.js",
+  "/tempo-traveller-rent/page": "app/tempo-traveller-rent/page.js",
+  "/car-rental-goa/page": "app/car-rental-goa/page.js"
 }

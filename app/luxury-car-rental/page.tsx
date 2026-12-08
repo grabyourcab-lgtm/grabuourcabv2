@@ -8,8 +8,8 @@
 // export const metadata: Metadata = {
 //   title: "Luxury Car on Rent in Delhi NCR | Self Drive, Wedding & Corporate Rental",
 //   alternates: {
-//       canonical: "/luxury-car-rental",
-//     },
+//     canonical: "/luxury-car-rental",
+//   },
 //   description:
 //     "Book luxury cars on rent in Delhi NCR for weddings, self-drive trips, corporate travel, airport transfers, VIP guests, movie shoots and special occasions. Mercedes, BMW, Audi, Defender, Rolls Royce, Vellfire and more.",
 // };
@@ -67,6 +67,30 @@
 // .loc-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 // .loc-pills span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
 //   border-radius:3px;padding:6px 12px;font-size:12px;font-weight:600;color:#fff}
+
+// /* ---- Luxury hero banner (image on desktop + mobile) ---- */
+// .luxury-hero{
+//   background-color:var(--slate);
+//   background-image:url('/pages_banners/luxury-rent.png');
+//   background-repeat:no-repeat;
+//   background-size:cover;
+//   background-position:center center;
+//   position:relative;
+//   width:100%;
+//   min-height:60vh;
+//   display:flex;
+//   align-items:center;
+//   overflow:hidden;
+// }
+// /* overlay: hidden on desktop, shown only on mobile */
+// .luxury-hero .hero-overlay{
+//   display:none;
+//   position:absolute;
+//   inset:0;
+//   background:rgba(0,0,0,.55);
+//   z-index:0;
+// }
+// .luxury-hero .container{position:relative;z-index:1;width:100%}
 
 // /* SEO content blocks */
 // .seo-wrap{max-width:840px}
@@ -173,15 +197,17 @@
 //   .info-block .ico{width:42px;height:42px}
 // }
 
-
-
+// /* ---- MOBILE ONLY: banner image stays visible + dark overlay ON ---- */
 // @media (max-width: 767px) {
-//   .page-hero {
-//     background: linear-gradient(
-//       135deg,
-//       var(--red) 0%,
-//       var(--red-dark) 100%
-//     ) !important;
+//   .luxury-hero{
+//     min-height:50vh;
+//     background-size:cover;
+//     background-position:center center;
+//   }
+
+//   /* overlay sirf mobile pe dikhega */
+//   .luxury-hero .hero-overlay{
+//     display:block;
 //   }
 
 //   .page-hero h1,
@@ -194,7 +220,6 @@
 //     color: #fff !important;
 //   }
 // }
-
 // `;
 
 // /* Why Choose Grab Your Cab for Luxury Car Rental? - EXACT MATCH from document */
@@ -354,76 +379,36 @@
 //       <Header />
 
 //       {/* ---------- HERO ---------- */}
-     
-// <section
-//   className="page-hero"
-//   style={{
-//     backgroundImage: "url('/pages_banners/luxury-rent.png')",
-//     backgroundRepeat: "no-repeat",
-//     backgroundSize: "cover",
-//     backgroundPosition: "center center",
-//     position: "relative",
-//     width: "100%",
-//     minHeight: "60vh",
-//     display: "flex",
-//     alignItems: "center",
-//     overflow: "hidden",
-//   }}
-// >
-//   {/* Dark overlay */}
-//   <div
-//     style={{
-//       position: "absolute",
-//       inset: 0,
-//       background: "rgba(0, 0, 0, 0.35)",
-//       zIndex: 0,
-//     }}
-//   />
+//       <section className="page-hero luxury-hero">
+//         {/* Overlay: desktop pe hidden, sirf mobile pe visible (CSS se control) */}
+//         <div className="hero-overlay" />
 
-//   <div
-//     className="container"
-//     style={{
-//       position: "relative",
-//       zIndex: 1,
-//       width: "100%",
-//     }}
-//   >
-//     <div className="crumbs">
-//       <Link href="/" style={{ color: "white" }}>
-//         Home
-//       </Link>
+//         <div className="container">
+//           <div className="crumbs">
+//             <Link href="/" style={{color:"black"}} >
+//               Home
+//             </Link>
 
-//       <span>/</span>
+//             <span>/</span>
 
-//       <b style={{ color: "white" }}>
-//         Luxury Car Rental
-//       </b>
-//     </div>
+//             <b style={{ color: "black" }}>Luxury Car Rental</b>
+//           </div>
 
-//     <h1 style={{ color: "white" }}>
-//       Luxury Car on Rent in Delhi NCR
-//     </h1>
+//           <h1 style={{ color: "black" }}>Luxury Car on Rent in Delhi NCR</h1>
 
-//     <div className="hero-ctas">
-//       <a
-//         href="https://wa.me/917522817555"
-//         className="btn btn-wa"
-//       >
-//         Book on WhatsApp
-//       </a>
+//           <div className="hero-ctas">
+//             <a href="https://wa.me/917522817555" className="btn btn-wa">
+//               Book on WhatsApp
+//             </a>
 
-//       <a
-//         href="tel:+917522817555"
-//         className="btn btn-ghost"
-//       >
-//         Call to Book
-//       </a>
-//     </div>
-//   </div>
-// </section>
+//             <a href="tel:+917522817555" className="btn btn-ghost">
+//               Call to Book
+//             </a>
+//           </div>
+//         </div>
+//       </section>
 
-
-//       <TaxiSearch/>
+//       <TaxiSearch />
 
 //       {/* ---------- H2: LUXURY CAR ON RENT IN DELHI NCR - EXACT MATCH ---------- */}
 //       <section className="sec">
@@ -1084,7 +1069,9 @@
 //           </div>
 //         </div>
 //       </section>
-//             <SeperateServices current="luxury-car-rental"/>
+
+//       <SeperateServices current="luxury-car-rental" />
+
 //       {/* ---------- OFFICE / LOCATION ---------- */}
 //       {/* <section className="sec grey">
 //         <div className="container">
@@ -1145,7 +1132,6 @@
 //     </>
 //   );
 // }
-
 
 import Footer from "@/components/site/Footer";
 import Header from "@/components/site/Header";
@@ -1521,10 +1507,82 @@ const faqs = [
   },
 ];
 
+/* ---------- JSON-LD SCHEMA ---------- */
+const breadcrumbSchema = {
+  "@context": "https://schema.org/",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://www.grabyourcab.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Luxury Car on Rent",
+      item: "https://www.grabyourcab.com/luxury-car-rental",
+    },
+  ],
+};
+
+const productSchema = {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  name: "Luxury Car on Rent",
+  image: "https://www.grabyourcab.com/pages_banners/luxury-rent.png",
+  description:
+    "Luxury self-drive cars can be suitable for personal travel, romantic date, business trips, special occasions, weekend travel, events and selected outstation journeys. Customers can enquire about available self-drive luxury cars based on their preferred vehicle, travel dates, rental duration and pickup location.",
+  brand: {
+    "@type": "Brand",
+    name: "Grab Your Cab",
+  },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.7",
+    bestRating: "5",
+    worstRating: "1",
+    ratingCount: "35",
+  },
+};
+
+// FAQ schema = same Q&As as the visible FAQ
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+
+const jsonLd = (data: object) => ({
+  __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+});
+
 export default function LuxuryCarRentalPage() {
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: pageCss }} />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(productSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(faqSchema)}
+      />
+
       <Header />
 
       {/* ---------- HERO ---------- */}

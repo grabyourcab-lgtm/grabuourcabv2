@@ -79,7 +79,6 @@
 // .seo-block ul{margin:0 0 12px 20px}
 // .seo-block ul li{color:var(--text);font-size:14.5px;line-height:1.8}
 
-// // .sec-head{text-align:center;margin-bottom:34px}
 // .sec-head{
 //   display:block !important;
 //   width:100% !important;
@@ -87,7 +86,6 @@
 //   margin-bottom:34px;
 // }
 // .sec-head .eyebrow{display:block;color:var(--red);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
-// // .sec-head h2{font-size:clamp(24px,3.2vw,32px);font-weight:700;display:inline-block;position:relative;padding-bottom:14px}
 // .sec-head h2{
 //   display:block !important;
 //   width:100% !important;
@@ -131,17 +129,6 @@
 // .why-grid .item p{color:var(--muted);font-size:13.5px;margin-top:4px;line-height:1.6}
 
 // /* service cards (for Car Rental Services Available in Goa) */
-// // .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-// // .svc-grid{
-// //   display:grid !important;
-// //   grid-template-columns:repeat(2,1fr) !important;
-// //   gap:20px;
-// //   width:100%;
-// // }
-// // .svc-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 22px}
-// // .svc-card h3{font-size:16.5px;font-weight:700;margin-bottom:10px;color:var(--ink)}
-// // .svc-card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
-
 // .svc-grid{
 //   display:grid;
 //   grid-template-columns:repeat(2,1fr);
@@ -245,6 +232,28 @@
 //   .garage-map{min-height:240px}
 //   .garage-map iframe{min-height:240px}
 //   .info-block .ico{width:42px;height:42px}
+// }
+
+// /* ============================================================
+//    MOBILE ONLY — hero banner overlay + white text
+//    (desktop view me kuch bhi change nahi hoga)
+//    ============================================================ */
+// .goa-hero .hero-overlay{display:none;}
+
+// @media (max-width:767px){
+//   .goa-hero .hero-overlay{
+//     display:block;
+//     position:absolute;
+//     inset:0;
+//     background:rgba(0,0,0,.55);
+//     z-index:0;
+//     pointer-events:none;
+//   }
+//   .goa-hero h1,
+//   .goa-hero .crumbs,
+//   .goa-hero .crumbs a,
+//   .goa-hero .crumbs span,
+//   .goa-hero .crumbs b{color:#fff !important;}
 // }
 // `;
 
@@ -357,7 +366,7 @@
 //       <Header />
 
 //       {/* ---------- HERO ---------- */}
-//       <section className="page-hero"
+//       <section className="page-hero goa-hero"
 //       style={{
 //         backgroundImage:"url('/banners/goa-page.png')",
 //        backgroundRepeat: "no-repeat",
@@ -371,16 +380,9 @@
 //     justifyContent: "flex-start",
 //       }}
 //       >
-//          {/* Optional dark overlay for text readability */}
-//   {/* <div
-//     style={{
-//       position: "absolute",
-//       inset: 0,
-//       background: "rgba(0, 0, 0, 0.45)",
-//       zIndex: 0,
-//       pointerEvents: "none",
-//     }}
-//   ></div> */}
+//          {/* Mobile-only overlay (desktop pe hidden — CSS se control) */}
+//         <div className="hero-overlay" />
+
 //         <div className="container" style={{
 //     position: "relative",
 //     zIndex: 1,
@@ -1279,10 +1281,82 @@ const faqs = [
   },
 ];
 
+/* ---------- JSON-LD SCHEMA ---------- */
+const breadcrumbSchema = {
+  "@context": "https://schema.org/",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://www.grabyourcab.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Car Rental in Goa",
+      item: "https://www.grabyourcab.com/car-rental-goa",
+    },
+  ],
+};
+
+const productSchema = {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  name: "Car Rental in Goa",
+  image: "https://www.grabyourcab.com/banners/goa-page.png",
+  description:
+    "Grab Your Cab offers taxi in Goa for travellers with private transport needs for leisure trip, airport transfer, business travel, weekend trip and outstation travel. You can hire a car according to your needs and convenience and plan your journey around your schedule.",
+  brand: {
+    "@type": "Brand",
+    name: "Grab Your Cab",
+  },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.8",
+    bestRating: "5",
+    worstRating: "1",
+    ratingCount: "33",
+  },
+};
+
+// FAQ schema = same Q&As as the visible FAQ
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+
+const jsonLd = (data: object) => ({
+  __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+});
+
 export default function CarRentalInGoaPage() {
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: pageCss }} />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(productSchema)}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(faqSchema)}
+      />
+
       <Header />
 
       {/* ---------- HERO ---------- */}
