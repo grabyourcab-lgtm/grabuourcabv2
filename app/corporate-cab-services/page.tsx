@@ -8,8 +8,8 @@
 // export const metadata: Metadata = {
 //   title: "Corporate Cab Services & Corporate Car Rental in Delhi NCR | Grab Your Cab",
 //   alternates: {
-//       canonical: "/corporate-cab-services",
-//     },
+//     canonical: "/corporate-cab-services",
+//   },
 //   description:
 //     "Corporate cab services, corporate taxi services, corporate car rental, employee transportation, airport transfers, executive travel, self drive cars, tempo travellers and buses across Delhi NCR and major cities in India.",
 // };
@@ -67,6 +67,36 @@
 // .loc-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 // .loc-pills span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
 //   border-radius:3px;padding:6px 12px;font-size:12px;font-weight:600;color:#fff}
+
+// /* ---- Corporate hero banner (image on desktop + mobile) ---- */
+// .corp-hero{
+//   background-color:var(--slate);
+//   background-image:url('/pages_banners/corporate-cab.png');
+//   background-repeat:no-repeat;
+//   background-size:cover;
+//   background-position:center center;
+//   position:relative;
+//   width:100%;
+//   height:67vh;
+//   display:flex;
+//   align-items:center;
+//   overflow:hidden;
+// }
+// /* overlay: desktop pe hidden, sirf mobile pe visible */
+// .corp-hero .hero-overlay{
+//   display:none;
+//   position:absolute;
+//   inset:0;
+//   background:rgba(0,0,0,.55);
+//   z-index:0;
+// }
+// .corp-hero .container{position:relative;z-index:1;width:100%}
+// /* desktop text color (black, jaisa pehle tha) */
+// .corp-hero .crumbs,
+// .corp-hero .crumbs a,
+// .corp-hero .crumbs span,
+// .corp-hero .crumbs b,
+// .corp-hero h1{color:#000}
 
 // /* SEO content blocks */
 // .seo-wrap{max-width:840px}
@@ -183,6 +213,29 @@
 //   .garage-map{min-height:240px}
 //   .garage-map iframe{min-height:240px}
 //   .info-block .ico{width:42px;height:42px}
+// }
+
+// /* ---- MOBILE ONLY: banner image visible + dark overlay ON + white text ---- */
+// @media (max-width: 767px) {
+//   .corp-hero{
+//     height:auto;
+//     min-height:50vh;
+//     padding:40px 0;
+//     background-size:cover;
+//     background-position:center center;
+//   }
+
+//   .corp-hero .hero-overlay{
+//     display:block;
+//   }
+
+//   .corp-hero h1,
+//   .corp-hero .crumbs,
+//   .corp-hero .crumbs a,
+//   .corp-hero .crumbs span,
+//   .corp-hero .crumbs b{
+//     color:#fff !important;
+//   }
 // }
 // `;
 
@@ -385,67 +438,35 @@
 //       <Header />
 
 //       {/* ---------- HERO ---------- */}
-     
-// <section
-//   className="page-hero"
-//   style={{
-//     backgroundImage: "url('/pages_banners/corporate-cab.png')",
-//     backgroundRepeat: "no-repeat",
-//     backgroundSize: "cover",
-//     backgroundPosition: "center",
-//     position: "relative",
-//     width: "100%",
-//     height: "67vh",
-//     display: "flex",
-//     alignItems: "center"
-//   }}
-// >
-//   <div
-//     className="container"
-//     style={{
-//       position: "relative",
-//       zIndex: 1,
-//       width: "100%"
-//     }}
-//   >
-//     <div className="crumbs">
-//       <Link
-//         style={{ color: "black" }}
-//         href="/"
-//       >
-//         Home
-//       </Link>
+//       <section className="page-hero corp-hero">
+//         {/* Overlay: desktop pe hidden, sirf mobile pe visible (CSS se control) */}
+//         <div className="hero-overlay" />
 
-//       <span>/</span>
+//         <div className="container">
+//           <div className="crumbs">
+//             <Link href="/">Home</Link>
 
-//       <b style={{ color: "black" }}>
-//         Corporate Cab Services
-//       </b>
-//     </div>
+//             <span>/</span>
 
-//     <h1 style={{ color: "black" }}>
-//       Corporate Cab Services &amp; <br />
-//       Corporate  Car Rental in Delhi NCR
-//     </h1>
+//             <b>Corporate Cab Services</b>
+//           </div>
 
-//     <div className="hero-ctas">
-//       <a
-//         href="https://wa.me/917522817555"
-//         className="btn btn-wa"
-//       >
-//         Book on WhatsApp
-//       </a>
+//           <h1>
+//             Corporate Cab Services &amp; <br />
+//             Corporate Car Rental in Delhi NCR
+//           </h1>
 
-//       <a
-//         href="tel:+917522817555"
-//         className="btn btn-ghost"
-//       >
-//         Call to Book
-//       </a>
-//     </div>
-//   </div>
-// </section>
+//           <div className="hero-ctas">
+//             <a href="https://wa.me/917522817555" className="btn btn-wa">
+//               Book on WhatsApp
+//             </a>
 
+//             <a href="tel:+917522817555" className="btn btn-ghost">
+//               Call to Book
+//             </a>
+//           </div>
+//         </div>
+//       </section>
 
 //       <TaxiSearch />
 
@@ -770,7 +791,9 @@
 //           </div>
 //         </div>
 //       </section>
-//             <SeperateServices current="corporate-cab-services" />
+
+//       <SeperateServices current="corporate-cab-services" />
+
 //       {/* ---------- OUR OFFICE / LOCATION ---------- */}
 //       {/* <section className="sec">
 //         <div className="container">
@@ -1265,9 +1288,76 @@ const faqs = [
   },
 ];
 
+/* ---------- JSON-LD SCHEMAS ---------- */
+const breadcrumbSchema = {
+  "@context": "https://schema.org/",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://www.grabyourcab.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Corporate Cab Services",
+      item: "https://www.grabyourcab.com/corporate-cab-services",
+    },
+  ],
+};
+
+const productSchema = {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  name: "Corporate Cab Services",
+  image: "https://www.grabyourcab.com/pages_banners/corporate-cab.png",
+  description:
+    "Grab Your Cab provides corporate cab services, corporate taxi services and corporate car rental solutions for startups, SMEs, MNCs, IT companies, manufacturing units, educational institutions, hospitals, event companies and business travelers across Delhi NCR and major cities in India.",
+  brand: {
+    "@type": "Brand",
+    name: "Grab Your Cab",
+  },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.8",
+    bestRating: "5",
+    worstRating: "1",
+    ratingCount: "36",
+  },
+};
+
+// FAQ schema is generated from the same `faqs` array shown on the page
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+
 export default function CorporateCabServicesPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+
       <style dangerouslySetInnerHTML={{ __html: pageCss }} />
       <Header />
 

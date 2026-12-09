@@ -179,6 +179,28 @@
 //   .garage-map iframe{min-height:240px}
 //   .info-block .ico{width:42px;height:42px}
 // }
+
+// /* ============================================================
+//    MOBILE ONLY — hero banner overlay + white text
+//    (desktop view me kuch bhi change nahi hoga)
+//    ============================================================ */
+// .meerut-hero .hero-overlay{display:none;}
+
+// @media (max-width:767px){
+//   .meerut-hero .hero-overlay{
+//     display:block;
+//     position:absolute;
+//     inset:0;
+//     background:rgba(0,0,0,.55);
+//     z-index:0;
+//     pointer-events:none;
+//   }
+//   .meerut-hero h1,
+//   .meerut-hero .crumbs,
+//   .meerut-hero .crumbs a,
+//   .meerut-hero .crumbs span,
+//   .meerut-hero .crumbs b{color:#fff !important;}
+// }
 // `;
 
 // const popularRoutes = [
@@ -281,7 +303,7 @@
 //       <Header />
 
 //       {/* ---------- HERO ---------- */}
-//       <section className="page-hero"
+//       <section className="page-hero meerut-hero"
 //       style={{
 //         backgroundImage:"url('/banners/meerut-page.png')",
 //         backgroundRepeat: "no-repeat",
@@ -295,16 +317,9 @@
 //     justifyContent: "flex-start",
 //       }}
 //       >
-//         {/* Optional dark overlay for text readability */}
-//   {/* <div
-//     style={{
-//       position: "absolute",
-//       inset: 0,
-//       background: "rgba(0, 0, 0, 0.45)",
-//       zIndex: 0,
-//       pointerEvents: "none",
-//     }}
-//   ></div> */}
+//         {/* Mobile-only overlay (desktop pe hidden — CSS se control) */}
+//         <div className="hero-overlay" />
+
 //         <div className="container"   style={{
 //     position: "relative",
 //     zIndex: 1,
@@ -1043,9 +1058,76 @@ const faqs = [
   },
 ];
 
+/* ---------- JSON-LD SCHEMAS ---------- */
+const breadcrumbSchema = {
+  "@context": "https://schema.org/",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://www.grabyourcab.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Taxi Service in Meerut",
+      item: "https://www.grabyourcab.com/taxi-service-meerut",
+    },
+  ],
+};
+
+const productSchema = {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  name: "Taxi Service in Meerut",
+  image: "https://www.grabyourcab.com/banners/meerut-page.png",
+  description:
+    "Grab Your Cab is now at your service to provide comfortable and reliable taxi service in Meerut for local travel, airport transfer, railway station pick up, business travel, family travel or outstation travel.",
+  brand: {
+    "@type": "Brand",
+    name: "Grab Your Cab",
+  },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.7",
+    bestRating: "5",
+    worstRating: "1",
+    ratingCount: "32",
+  },
+};
+
+// FAQ schema is generated from the same `faqs` array shown on the page
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+
 export default function TaxiServiceInMeerutPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+
       <style dangerouslySetInnerHTML={{ __html: pageCss }} />
       <Header />
 
@@ -1493,7 +1575,7 @@ export default function TaxiServiceInMeerutPage() {
                 <div>
                   <h3>Phone Number</h3>
                   <p>
-                    <a href="tel:+917522817555">+91-9108617014</a>
+                    <a href="tel:+919108617014">+91-9108617014</a>
                   </p>
                 </div>
               </div>
