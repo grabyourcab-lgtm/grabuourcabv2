@@ -12,7 +12,20 @@ import firstBlogImg from "../images/first-blog.png"
 import secondBlogImg from "../images/second-blog.webp"
 import thirdBlogImg from "../images/third-blog.webp"
 import fourthBlogImg from "../images/fourth-blog.webp"
+import fifthBlogImg from "../images/fifth-blog.png"
+
+
+
 export const blogs: Blog[] = [
+   {
+    slug: "corporate-travel-vehicle-guide-delhi-ncr",
+    title: "Corporate Travel in Delhi NCR: Employee Transport & Executive Travel",
+    excerpt: `Business transportation involves more than arranging a car for an office meeting. Companies need vehicles for daily employee commutes, shift-based pickup and drop, executive travel, airport transfers, client visits and corporate events. Managing all these requirements becomes easier when businesses have access to suitable vehicles and a transportation partner who understands their schedules.`,
+    category: "Corporate",
+    date: "11 Dec 2026",
+    thumbnail: fifthBlogImg,
+    readTime: "8 min read",
+  },
   {
   slug: "tempo-traveller-on-rent-delhi-ncr-jewar-airport",
   title: "Tempo Traveller on Rent in Delhi NCR and Jewar Airport",

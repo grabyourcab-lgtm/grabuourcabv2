@@ -16,45 +16,40 @@
       "static/chunks/main-app.js",
       "static/chunks/app/not-found.js"
     ],
+    "/blogs/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/blogs/page.js"
+    ],
+    "/blogs/layout": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/blogs/layout.js"
+    ],
+    "/blogs/corporate-travel-vehicle-guide-delhi-ncr/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/blogs/corporate-travel-vehicle-guide-delhi-ncr/page.js"
+    ],
+    "/_not-found/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/_not-found/page.js"
+    ],
+    "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js"
+    ],
+    "/blogs/self-drive-car-rental-noida-guide/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/blogs/self-drive-car-rental-noida-guide/page.js"
+    ],
     "/corporate-cab-services/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/corporate-cab-services/page.js"
-    ],
-    "/taxi-service-meerut/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/taxi-service-meerut/page.js"
-    ],
-    "/car-rental-goa/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/car-rental-goa/page.js"
-    ],
-    "/car-rent-faridabad/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/car-rent-faridabad/page.js"
-    ],
-    "/taxi-service-ghaziabad/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/taxi-service-ghaziabad/page.js"
-    ],
-    "/cars/[slug]/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/cars/[slug]/page.js"
-    ],
-    "/taxi-service-greater-noida/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/taxi-service-greater-noida/page.js"
-    ],
-    "/jewar-airport-cab-service/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/jewar-airport-cab-service/page.js"
     ]
   }
 }

@@ -1,7 +1,8 @@
 {
-  "/taxi-service-meerut/page": "app/taxi-service-meerut/page.js",
-  "/taxi-service-ghaziabad/page": "app/taxi-service-ghaziabad/page.js",
-  "/jewar-airport-cab-service/page": "app/jewar-airport-cab-service/page.js",
-  "/taxi-service-greater-noida/page": "app/taxi-service-greater-noida/page.js",
-  "/car-rental-goa/page": "app/car-rental-goa/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/corporate-cab-services/page": "app/corporate-cab-services/page.js",
+  "/blogs/self-drive-car-rental-noida-guide/page": "app/blogs/self-drive-car-rental-noida-guide/page.js",
+  "/blogs/page": "app/blogs/page.js",
+  "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page": "app/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport/page.js",
+  "/blogs/corporate-travel-vehicle-guide-delhi-ncr/page": "app/blogs/corporate-travel-vehicle-guide-delhi-ncr/page.js"
 }
