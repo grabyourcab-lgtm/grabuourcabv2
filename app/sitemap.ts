@@ -1,3 +1,81 @@
+// import type { MetadataRoute } from "next";
+
+// const BASE_URL = "https://www.grabyourcab.com";
+// const LAST_MODIFIED = new Date("2026-11-23T10:32:47+00:00");
+
+// const pages: { path: string; priority: number }[] = [
+//   { path: "/", priority: 1 },
+//   { path: "/taxi-service-delhi", priority: 0.8 },
+//   { path: "/self-drive-car-rental-delhi", priority: 0.8 },
+//   { path: "/cab-service-gurgaon", priority: 0.8 },
+//   { path: "/self-drive-car-rental-gurgaon", priority: 0.8 },
+//   { path: "/cab-service-noida", priority: 0.8 },
+//   { path: "/self-drive-car-rental-noida", priority: 0.8 },
+//   { path: "/taxi-service-greater-noida", priority: 0.8 },
+//   { path: "/jewar-airport-cab-service", priority: 0.8 },
+//   { path: "/taxi-service-ghaziabad", priority: 0.8 },
+//   { path: "/car-rent-faridabad", priority: 0.8 },
+//   { path: "/taxi-service-meerut", priority: 0.8 },
+//   { path: "/car-rental-goa", priority: 0.8 },
+//   { path: "/tempo-traveller-rent", priority: 0.8 },
+//   { path: "/luxury-car-rental", priority: 0.8 },
+//   { path: "/corporate-cab-services", priority: 0.8 },
+//   { path: "/blogs", priority: 0.8 },
+//   { path: "/about-us", priority: 0.8 },
+//   { path: "/contact", priority: 0.8 },
+//   { path: "/cars/maruti-wagon-r", priority: 0.8 },
+//   { path: "/cars/maruti-celerio", priority: 0.8 },
+//   { path: "/cars/maruti-swift-dzire", priority: 0.8 },
+//   { path: "/cars/hyundai-aura", priority: 0.8 },
+//   { path: "/cars/honda-city", priority: 0.8 },
+//   { path: "/cars/toyota-corolla-altis", priority: 0.8 },
+//   { path: "/cars/tata-nexon", priority: 0.8 },
+//   { path: "/cars/maruti-brezza", priority: 0.8 },
+//   { path: "/fleet", priority: 0.8 },
+//   { path: "/delhi-ncr", priority: 0.8 },
+//   { path: "/goa", priority: 0.8 },
+//   { path: "/noida-international-airport-jewar", priority: 0.8 },
+//   { path: "/blogs/self-drive-car-rental-diwali", priority: 0.64 },
+//   { path: "/blogs/best-places-to-visit-near-delhi-by-cab", priority: 0.64 },
+//   { path: "/cars/nissan-magnite", priority: 0.64 },
+//   { path: "/cars/toyota-urban-cruiser", priority: 0.64 },
+//   { path: "/taxi-service-delhi-ncr", priority: 0.64 },
+//   { path: "/self-drive-car-rental-delhi-ncr", priority: 0.64 },
+//   { path: "/luxury-cars-on-rent-delhi-ncr", priority: 0.64 },
+//   { path: "/tempo-travellers-delhi-ncr", priority: 0.64 },
+//   { path: "/luxury-bus-delhi-ncr", priority: 0.64 },
+//   { path: "/special-customized-delhi-ncr", priority: 0.64 },
+//   { path: "/corporate-taxi-car-rental-delhi-ncr", priority: 0.64 },
+//   { path: "/taxi-service-goa", priority: 0.64 },
+//   { path: "/self-drive-car-rental-goa", priority: 0.64 },
+//   { path: "/luxury-cars-on-rent-goa", priority: 0.64 },
+//   { path: "/tempo-travellers-goa", priority: 0.64 },
+//   { path: "/luxury-bus-goa", priority: 0.64 },
+//   { path: "/special-customized-goa", priority: 0.64 },
+//   { path: "/corporate-taxi-car-rental-goa", priority: 0.64 },
+//   { path: "/taxi-service-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/self-drive-car-rental-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/luxury-cars-on-rent-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/tempo-travellers-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/luxury-bus-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/special-customized-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/corporate-taxi-car-rental-noida-international-airport-jewar", priority: 0.64 },
+//   { path: "/cars/audi-a3", priority: 0.512 },
+//   { path: "/cars/audi-a4", priority: 0.512 },
+//   { path: "/cars/audi-a3-convertible", priority: 0.512 },
+//   { path: "/cars/mercedes-c-class", priority: 0.512 },
+//   { path: "/cars/mercedes-c-220", priority: 0.512 },
+//   { path: "/cars/mercedes-e-class", priority: 0.512 },
+// ];
+
+// export default function sitemap(): MetadataRoute.Sitemap {
+//   return pages.map(({ path, priority }) => ({
+//     url: `${BASE_URL}${path}`,
+//     lastModified: LAST_MODIFIED,
+//     priority,
+//   }));
+// }
+
 import type { MetadataRoute } from "next";
 
 const BASE_URL = "https://www.grabyourcab.com";
@@ -35,6 +113,9 @@ const pages: { path: string; priority: number }[] = [
   { path: "/delhi-ncr", priority: 0.8 },
   { path: "/goa", priority: 0.8 },
   { path: "/noida-international-airport-jewar", priority: 0.8 },
+  { path: "/blogs/corporate-travel-vehicle-guide-delhi-ncr", priority: 0.64 },
+  { path: "/blogs/tempo-traveller-on-rent-delhi-ncr-jewar-airport", priority: 0.64 },
+  { path: "/blogs/self-drive-car-rental-noida-guide", priority: 0.64 },
   { path: "/blogs/self-drive-car-rental-diwali", priority: 0.64 },
   { path: "/blogs/best-places-to-visit-near-delhi-by-cab", priority: 0.64 },
   { path: "/cars/nissan-magnite", priority: 0.64 },
